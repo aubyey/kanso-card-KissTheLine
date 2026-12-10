@@ -59,7 +59,7 @@
       "icon": "phone"
     }
   ],
-  "gallery": ["./images/KissTheLine1.jpg", "./images/KissTheLine2.jpg", "./images/KissTheLine3.jpg", "./images/KissTheLine4.jpg",
+  "gallery": ["./images/KissTheLine2.jpg", "./images/KissTheLine3.jpg", "./images/KissTheLine10.jpg","./images/KissTheLine4.jpg",
    "./images/KissTheLine5.jpg", "./images/KissTheLine6.jpg", "./images/KissTheLine7.jpg", "./images/KissTheLine8.jpg",
-    "./images/KissTheLine10.jpg", "./images/KissTheLine11.jpg"]
+     "./images/KissTheLine11.jpg"]
 }
