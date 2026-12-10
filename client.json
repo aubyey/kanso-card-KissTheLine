@@ -1,0 +1,65 @@
+{
+  "name": "Kiss The Line",
+  "contactName": "Kiss The Line",
+  "role": "One Tap. Instant Connect.",
+  "bio": "Kiss The Line, an OPM band composed of four members from Tarlac.",
+  "avatar": "./images/KissTheLine_Profile.jpg",
+  "phone": "+639760265025",
+  "phone2": "",
+  "email": "",
+  "branding": {
+    "tagline": "OPM Band · Tarlac",
+    "accent": "#D4D4D8",
+    "initials": "KL",
+    "verified": false
+  },
+  "quickActions": ["instagram", "facebook", "tiktok", "call", "sms", "share"],
+  "links": [
+    {
+      "label": "Spotify",
+      "subtitle": "Listen to Kiss The Line",
+      "href": "https://open.spotify.com/artist/1QaaQ6NTYxLYHsXiGlLPt5?si=8i4VQbJiQ7usdF4JS-0itA&utm_source=copy-link",
+      "icon": "spotify"
+    },
+    {
+      "label": "Apple Music",
+      "subtitle": "Listen on Apple Music",
+      "href": "https://music.apple.com/ph/artist/kiss-the-line/1893586257",
+      "icon": "music"
+    },
+    {
+      "label": "YouTube",
+      "subtitle": "@kisstheline",
+      "href": "https://youtube.com/@kisstheline?si=rl12DwNih0XQr8Tg",
+      "icon": "youtube"
+    },
+    {
+      "label": "Instagram",
+      "subtitle": "@kissthelineband",
+      "href": "https://www.instagram.com/kissthelineband?hvrq=dnZpYnFlYjBmNzUw",
+      "icon": "instagram"
+    },
+    {
+      "label": "Facebook / Messenger",
+      "subtitle": "Kiss The Line",
+      "href": "https://www.facebook.com/share/18gNk1NKmg/?mibextid=wwXIfr",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "subtitle": "@kissthelineband",
+      "href": "https://www.tiktok.com/@kissthelineband?_r=1&_t=ZS-9C506cWusUO",
+      "icon": "tiktok"
+    },
+    {
+      "label": "Bookings & Inquiries",
+      "subtitle": "0976 026 5025",
+      "href": "tel:+639760265025",
+      "copy": "09760265025",
+      "icon": "phone"
+    }
+  ],
+  "gallery": ["./images/KissTheLine1.jpg", "./images/KissTheLine2.jpg", "./images/KissTheLine3.jpg", "./images/KissTheLine4.jpg",
+   "./images/KissTheLine5.jpg", "./images/KissTheLine6.jpg", "./images/KissTheLine7.jpg", "./images/KissTheLine8.jpg",
+    "./images/KissTheLine10.jpg", "./images/KissTheLine11.jpg"]
+}
